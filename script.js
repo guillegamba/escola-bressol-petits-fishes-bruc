@@ -195,12 +195,6 @@
             return `<button class="week-day kind-${dayKind(date, state.data)} ${key === dateKey(now) ? "is-today" : ""}" data-date="${key}" aria-pressed="${key === dateKey(state.selected)}" ${key === dateKey(now) ? 'aria-current="date"' : ""} aria-label="${shortDay(date)} ${date.getDate()}, ${escape(format(date, { dateStyle: "full" }))}"><span>${shortDay(date)}</span> <strong>${date.getDate()}</strong></button>`;
           })
           .join("");
-    $("share-btn").innerHTML =
-      `${icon("link")}Copia ${month ? "el mes" : state.view === "week" ? "la setmana" : "el dia"}`;
-    const keys = publishedKeys();
-    $("data-range").textContent = keys.length
-      ? `Dades: ${format(parseDate(keys[0]), { month: "short" })} - ${format(parseDate(keys.at(-1)), { month: "short", year: "numeric" })}`
-      : "";
   }
   // Course-calendar rows name a day (a closure, a camp, a workshop) without
   // publishing its programme, so "published" means a menu or activities.
@@ -239,8 +233,7 @@
       row = state.data[key],
       kind = dayKind(state.selected, state.data);
     if (kind === "school" || kind === "special") {
-      const mealLabels = ["Primer plat", "Segon plat", "Per acabar"];
-      return `${row.label ? `<div class="day-flag is-special">${icon("party-popper")}<span>${escape(row.label)}</span></div>` : ""}<div class="day-cards"><section class="diary-card menu-card">${character("foodie")}<div class="card-heading"><span>${icon("utensils")}</span><h2>Menú</h2></div>${row.menu.length ? `<ol class="meal-list">${row.menu.map((meal, i) => `<li><span class="meal-number" aria-hidden="true">${i + 1}</span><div>${mealLabels[i] ? `<span class="meal-label">${mealLabels[i]}</span>` : ""}<span class="meal-text">${escape(meal)}</span></div></li>`).join("")}</ol>` : "<p>Menú pendent de publicar.</p>"}</section><section class="diary-card activities-card personality-${forActivities(row.activities)}">${character(forActivities(row.activities))}<div class="card-heading"><span>${icon("shapes")}</span><h2>Activitats</h2></div>${row.activities.length ? `<ul class="activity-list">${row.activities.map((text) => `<li>${activity(text, key)}</li>`).join("")}</ul>` : "<p>Activitats pendents de publicar.</p>"}</section></div>`;
+      return `${row.label ? `<div class="day-flag is-special">${icon("party-popper")}<span>${escape(row.label)}</span></div>` : ""}<div class="day-cards"><section class="diary-card menu-card">${character("foodie")}<div class="card-heading"><span>${icon("utensils")}</span><h2>Menú</h2></div>${row.menu.length ? `<ol class="meal-list">${row.menu.map((meal, i) => `<li><span class="meal-number" aria-hidden="true">${i + 1}</span><div><span class="meal-text">${escape(meal)}</span></div></li>`).join("")}</ol>` : "<p>Menú pendent de publicar.</p>"}</section><section class="diary-card activities-card personality-${forActivities(row.activities)}">${character(forActivities(row.activities))}<div class="card-heading"><span>${icon("shapes")}</span><h2>Activitats</h2></div>${row.activities.length ? `<ul class="activity-list">${row.activities.map((text) => `<li>${activity(text, key)}</li>`).join("")}</ul>` : "<p>Activitats pendents de publicar.</p>"}</section></div>`;
     }
     const closed = kind === "closed";
     const title = closed
@@ -423,15 +416,6 @@
       $("date-title").focus();
     }
     if (action === "refresh") loadData(true);
-  });
-  $("share-btn").addEventListener("click", async () => {
-    updateUrl();
-    try {
-      await navigator.clipboard.writeText(location.href);
-      notify("Enllaç copiat! Ja el pots compartir.");
-    } catch {
-      notify("Copia l’enllaç de la barra d’adreces per compartir-lo.");
-    }
   });
   let touch;
   $("main-container").addEventListener(

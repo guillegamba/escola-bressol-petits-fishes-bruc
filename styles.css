@@ -425,15 +425,6 @@ button[hidden],
 .meal-list li > div {
   min-width: 0;
 }
-.meal-label {
-  display: block;
-  font-size: 9px;
-  font-weight: 900;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  opacity: 0.8;
-  margin-bottom: 3px;
-}
 .meal-text,
 .activity-list li {
   font-size: 14px;
@@ -532,15 +523,6 @@ button[hidden],
 .empty-day .text-button {
   margin-top: 14px;
   border: 1px solid var(--line);
-}
-.diary-footer {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 8px;
-  margin-top: 14px;
-  color: var(--muted);
-  font-size: 10px;
 }
 .preparation {
   padding-top: 2px;
@@ -1007,9 +989,6 @@ button[hidden],
   .schedule-notice {
     padding: 13px;
     font-size: 11px;
-  }
-  .diary-footer {
-    flex-wrap: wrap;
   }
   .bag-body {
     padding: 0 20px 20px;

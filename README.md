@@ -11,7 +11,7 @@ Diari no oficial de l'**Escola Bressol Petits Giraffes (Bruc)**, el grup que a l
 - **Setmana:** de dilluns a divendres amb el menú i les activitats. Toca un dia per veure'n el detall.
 - **Mes:** graella del mes amb navegació amb teclat. Els caps de setmana hi surten en gris i no es poden triar.
 - **Dies tancats i dies especials:** un dia sense escola (festiu, lliure disposició) es marca en terracota, amb un quadrat a la llegenda i el rètol «Escola tancada»; un dia amb escola i alguna cosa especial (taller, biblioteca, casal, celebració) porta un punt ambre. La resta del detall es queda dins del dia.
-- **Dates compartibles:** «Copia el dia», «Copia la setmana» o «Copia el mes» crea un enllaç a la vista seleccionada.
+- **Dates a l'adreça:** l'adreça del navegador recull el dia i la vista seleccionats, de manera que es pot compartir tal qual.
 - **La motxilla:** mostra només els materials indicats a les dades de l'escola, amb la referència del document i la pàgina. Si no n'hi ha, queda buida. Les caselles es desen per data i material en aquest navegador; no hi ha suggeriments ni entrada manual.
 - **Personatges:** formes orgàniques grans, retallades pels límits de les targetes. Cada personatge té només dos colors suaus i una cara, sense extremitats ni accessoris. El menú té una expressió satisfeta; les activitats trien una expressió esportiva, relaxada o curiosa. Fan un moviment breu en aparèixer i en passar-hi per sobre, i respecten la preferència de moviment reduït.
 - **Tema clar i fosc:** segueix el sistema fins que es tria manualment. Respecta el moviment reduït i permet ampliar el text.

@@ -56,8 +56,8 @@
   gap: 28px;
 }
 .diary-card {
-  padding: 24px 24px 184px;
-  min-height: 420px;
+  padding: 24px 24px 146px;
+  min-height: 300px;
   overflow: hidden;
 }
 .menu-card {
@@ -319,7 +319,7 @@
 }
 @media (max-width: 960px) {
   .diary-card {
-    min-height: 420px;
+    min-height: 0;
   }
   .meal-list,
   .activity-list {
@@ -348,8 +348,8 @@
     font-size: 26px;
   }
   .diary-card {
-    padding: 23px 23px 175px;
-    min-height: 400px;
+    padding: 23px 23px 140px;
+    min-height: 0;
   }
   .card-mascot {
     height: 170px;
