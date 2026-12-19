@@ -40,6 +40,7 @@
     "2026-10":
       "https://www.youtube.com/playlist?list=PLMMEEBLxpWRvd9OllWlKXk20wEjbYsLxD",
     "2026-11": "https://www.youtube.com/watch?v=x03DSOjgJ9g",
+    "2026-12": "https://www.youtube.com/watch?v=fHYnmf-WOkU",
   };
   const initialParams = new URLSearchParams(location.search);
   const state = {
